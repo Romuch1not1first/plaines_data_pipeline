@@ -1,0 +1,30 @@
+{
+  "table_name": "Execution_runs",
+  "description": "BigQuery table schema for execution run tracking",
+  "fields": [
+    {
+      "name": "id",
+      "field_type": "INTEGER",
+      "mode": "REQUIRED",
+      "description": "Auto-incrementing execution run ID"
+    },
+    {
+      "name": "Product_ID",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Product identifier from route data"
+    },
+    {
+      "name": "Date",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Execution date and time"
+    },
+    {
+      "name": "Execution_ID",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Unique execution identifier"
+    }
+  ]
+}

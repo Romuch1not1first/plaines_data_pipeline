@@ -1,0 +1,421 @@
+{
+  "table_name": "SearchsApify",
+  "description": "BigQuery table schema for flight search results from RapidAPI",
+  "required_fields": [
+    "execution_id", "id", "price", "direct", "origin", "destination",
+    "departure_0", "arrival_0", "duration_0", "origin_0", "destination_0",
+    "marketingCarrier_0", "operatingCarrier_0", "product_id", "search_timestamp",
+    "api_host", "session_id", "search_origin", "search_destination", "search_type",
+    "cabin_class", "passengers", "direct_flight_only", "departure_date", "return_date",
+    "market", "locale", "currency", "agent_name", "agent_url", "rating", "rating_count",
+    "departure_1", "arrival_1", "duration_1", "origin_1", "destination_1",
+    "marketing_carrier_1", "operating_carrier_1", "departure_2", "arrival_2", "duration_2",
+    "origin_2", "destination_2", "marketing_carrier_2", "operating_carrier_2",
+    "departure_3", "arrival_3", "duration_3", "origin_3", "destination_3",
+    "marketing_carrier_3", "operating_carrier_3", "is_direct", "total_segments",
+    "api_status", "response_processed_at"
+  ],
+  "sample_data": {
+    "execution_id": "test123",
+    "id": 1,
+    "price": 299.99,
+    "direct": true,
+    "origin": "TLV",
+    "destination": "ATH",
+    "departure_0": "2025-01-27T10:00:00Z",
+    "arrival_0": "2025-01-27T12:00:00Z",
+    "duration_0": 120,
+    "origin_0": "TLV",
+    "destination_0": "ATH",
+    "marketingCarrier_0": "Test Airline",
+    "operatingCarrier_0": "Test Airline",
+    "product_id": "test-1",
+    "search_timestamp": "2025-01-27T10:00:00Z",
+    "api_host": "test.api.com",
+    "session_id": "session123",
+    "search_origin": "TLV",
+    "search_destination": "ATH",
+    "search_type": "1way",
+    "cabin_class": "economy",
+    "passengers": 1,
+    "direct_flight_only": true,
+    "departure_date": "2025-01-27",
+    "return_date": null,
+    "market": "IL",
+    "locale": "en-US",
+    "currency": "USD",
+    "agent_name": null,
+    "agent_url": null,
+    "rating": null,
+    "rating_count": null,
+    "departure_1": null,
+    "arrival_1": null,
+    "duration_1": null,
+    "origin_1": null,
+    "destination_1": null,
+    "marketing_carrier_1": null,
+    "operating_carrier_1": null,
+    "departure_2": null,
+    "arrival_2": null,
+    "duration_2": null,
+    "origin_2": null,
+    "destination_2": null,
+    "marketing_carrier_2": null,
+    "operating_carrier_2": null,
+    "departure_3": null,
+    "arrival_3": null,
+    "duration_3": null,
+    "origin_3": null,
+    "destination_3": null,
+    "marketing_carrier_3": null,
+    "operating_carrier_3": null,
+    "is_direct": true,
+    "total_segments": 1,
+    "api_status": "success",
+    "response_processed_at": "2025-01-27T10:00:00Z"
+  },
+  "fields": [
+    {
+      "name": "execution_id",
+      "field_type": "STRING",
+      "mode": "REQUIRED",
+      "description": "Unique execution identifier"
+    },
+    {
+      "name": "id",
+      "field_type": "INTEGER",
+      "mode": "REQUIRED",
+      "description": "Auto-incrementing record ID"
+    },
+    {
+      "name": "price",
+      "field_type": "FLOAT",
+      "mode": "NULLABLE",
+      "description": "Flight price from API response"
+    },
+    {
+      "name": "direct",
+      "field_type": "BOOLEAN",
+      "mode": "NULLABLE",
+      "description": "Whether flight is direct"
+    },
+    {
+      "name": "origin",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Overall flight origin (from first segment)"
+    },
+    {
+      "name": "destination",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Overall flight destination (from first segment)"
+    },
+    {
+      "name": "departure_0",
+      "field_type": "DATETIME",
+      "mode": "NULLABLE",
+      "description": "Departure time for segment 0"
+    },
+    {
+      "name": "arrival_0",
+      "field_type": "DATETIME",
+      "mode": "NULLABLE",
+      "description": "Arrival time for segment 0"
+    },
+    {
+      "name": "duration_0",
+      "field_type": "INTEGER",
+      "mode": "NULLABLE",
+      "description": "Duration in minutes for segment 0"
+    },
+    {
+      "name": "origin_0",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Origin airport code for segment 0"
+    },
+    {
+      "name": "destination_0",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Destination airport code for segment 0"
+    },
+    {
+      "name": "marketingCarrier_0",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Marketing carrier name for segment 0"
+    },
+    {
+      "name": "operatingCarrier_0",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Operating carrier name for segment 0"
+    },
+    {
+      "name": "product_id",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Product identifier from route data"
+    },
+    {
+      "name": "search_timestamp",
+      "field_type": "TIMESTAMP",
+      "mode": "NULLABLE",
+      "description": "When the search was performed"
+    },
+    {
+      "name": "api_host",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "API host used for the request"
+    },
+    {
+      "name": "session_id",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Session ID from API response"
+    },
+    {
+      "name": "search_origin",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Original search origin from route"
+    },
+    {
+      "name": "search_destination",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Original search destination from route"
+    },
+    {
+      "name": "search_type",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Type of search (1way/roundtrip)"
+    },
+    {
+      "name": "cabin_class",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Cabin class requested"
+    },
+    {
+      "name": "passengers",
+      "field_type": "INTEGER",
+      "mode": "NULLABLE",
+      "description": "Number of passengers"
+    },
+    {
+      "name": "direct_flight_only",
+      "field_type": "BOOLEAN",
+      "mode": "NULLABLE",
+      "description": "Whether only direct flights were requested"
+    },
+    {
+      "name": "departure_date",
+      "field_type": "DATE",
+      "mode": "NULLABLE",
+      "description": "Calculated departure date"
+    },
+    {
+      "name": "return_date",
+      "field_type": "DATE",
+      "mode": "NULLABLE",
+      "description": "Calculated return date (if applicable)"
+    },
+    {
+      "name": "market",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Market code (default: IL)"
+    },
+    {
+      "name": "locale",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Locale code (default: en-US)"
+    },
+    {
+      "name": "currency",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Currency code (default: USD)"
+    },
+    {
+      "name": "agent_name",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Travel agent name (if available)"
+    },
+    {
+      "name": "agent_url",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Travel agent URL (if available)"
+    },
+    {
+      "name": "rating",
+      "field_type": "FLOAT",
+      "mode": "NULLABLE",
+      "description": "Agent rating (if available)"
+    },
+    {
+      "name": "rating_count",
+      "field_type": "INTEGER",
+      "mode": "NULLABLE",
+      "description": "Number of ratings (if available)"
+    },
+    {
+      "name": "departure_1",
+      "field_type": "TIMESTAMP",
+      "mode": "NULLABLE",
+      "description": "Departure time for segment 1"
+    },
+    {
+      "name": "arrival_1",
+      "field_type": "TIMESTAMP",
+      "mode": "NULLABLE",
+      "description": "Arrival time for segment 1"
+    },
+    {
+      "name": "duration_1",
+      "field_type": "INTEGER",
+      "mode": "NULLABLE",
+      "description": "Duration in minutes for segment 1"
+    },
+    {
+      "name": "origin_1",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Origin airport code for segment 1"
+    },
+    {
+      "name": "destination_1",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Destination airport code for segment 1"
+    },
+    {
+      "name": "marketing_carrier_1",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Marketing carrier name for segment 1"
+    },
+    {
+      "name": "operating_carrier_1",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Operating carrier name for segment 1"
+    },
+    {
+      "name": "departure_2",
+      "field_type": "TIMESTAMP",
+      "mode": "NULLABLE",
+      "description": "Departure time for segment 2"
+    },
+    {
+      "name": "arrival_2",
+      "field_type": "TIMESTAMP",
+      "mode": "NULLABLE",
+      "description": "Arrival time for segment 2"
+    },
+    {
+      "name": "duration_2",
+      "field_type": "INTEGER",
+      "mode": "NULLABLE",
+      "description": "Duration in minutes for segment 2"
+    },
+    {
+      "name": "origin_2",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Origin airport code for segment 2"
+    },
+    {
+      "name": "destination_2",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Destination airport code for segment 2"
+    },
+    {
+      "name": "marketing_carrier_2",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Marketing carrier name for segment 2"
+    },
+    {
+      "name": "operating_carrier_2",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Operating carrier name for segment 2"
+    },
+    {
+      "name": "departure_3",
+      "field_type": "TIMESTAMP",
+      "mode": "NULLABLE",
+      "description": "Departure time for segment 3"
+    },
+    {
+      "name": "arrival_3",
+      "field_type": "TIMESTAMP",
+      "mode": "NULLABLE",
+      "description": "Arrival time for segment 3"
+    },
+    {
+      "name": "duration_3",
+      "field_type": "INTEGER",
+      "mode": "NULLABLE",
+      "description": "Duration in minutes for segment 3"
+    },
+    {
+      "name": "origin_3",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Origin airport code for segment 3"
+    },
+    {
+      "name": "destination_3",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Destination airport code for segment 3"
+    },
+    {
+      "name": "marketing_carrier_3",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Marketing carrier name for segment 3"
+    },
+    {
+      "name": "operating_carrier_3",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Operating carrier name for segment 3"
+    },
+    {
+      "name": "is_direct",
+      "field_type": "BOOLEAN",
+      "mode": "NULLABLE",
+      "description": "Whether flight is direct (same as 'direct')"
+    },
+    {
+      "name": "total_segments",
+      "field_type": "INTEGER",
+      "mode": "NULLABLE",
+      "description": "Total number of segments in the flight"
+    },
+    {
+      "name": "api_status",
+      "field_type": "STRING",
+      "mode": "NULLABLE",
+      "description": "Status of API response processing"
+    },
+    {
+      "name": "response_processed_at",
+      "field_type": "TIMESTAMP",
+      "mode": "NULLABLE",
+      "description": "When response was processed"
+    }
+  ]
+}

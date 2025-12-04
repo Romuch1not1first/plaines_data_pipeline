@@ -1,0 +1,11 @@
+requests==2.31.0
+google-auth==2.23.4
+google-auth-oauthlib==1.1.0
+google-auth-httplib2==0.1.1
+google-api-python-client==2.108.0
+google-cloud-bigquery==3.13.0
+google-cloud-storage==2.10.0
+pandas==2.1.3
+numpy==1.24.3
+python-dotenv==1.0.0
+# concurrent-futures is built into Python 3.2+, no need to install
